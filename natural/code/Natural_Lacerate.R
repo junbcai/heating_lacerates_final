@@ -402,11 +402,7 @@ p_final_tentacles_5 <- ggplot(
     color = "Temperature"
   ) +
   my_theme +
-  theme(
-    legend.position = "right",
-    legend.justification = c(0, 1.4),
-    legend.box.just = "top"
-  )
+  theme(legend.position = "none")
 
 p_lacerate_combined <-
   (p_lacerates_tub_5 + guides(color = "none")) /
@@ -623,11 +619,8 @@ p_final_tentacles_p <- ggplot(
     color = "Temperature"
   ) +
   my_theme +
-  theme(
-    legend.position = "right",
-    legend.justification = c(0, 1.4),
-    legend.box.just = "top"
-  )
+  theme(legend.position = "none")
+
 
 p_lacerate_combined_p <-
   (p_lacerates_tub_p + guides(color = "none")) /
